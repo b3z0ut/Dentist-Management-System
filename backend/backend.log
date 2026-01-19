@@ -1,0 +1,1393 @@
+nohup: ignoring input
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.123:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 775-368-242
+127.0.0.1 - - [02/Jan/2026 14:26:00] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:24] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:24] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:24] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:24] "[31m[1mGET /api/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:26:24] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:24] "[31m[1mGET /api/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:26:35] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+/home/amrj/Desktop/ind/web/proj/backend/app.py:177: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = int(datetime.utcnow().timestamp())
+127.0.0.1 - - [02/Jan/2026 14:26:35] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:35] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:35] "OPTIONS /api/doctors HTTP/1.1" 200 -
+/home/amrj/Desktop/ind/web/proj/backend/app.py:215: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  acct = Account.query.get(int(acct_id))
+127.0.0.1 - - [02/Jan/2026 14:26:35] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:35] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:35] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:35] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:47] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:47] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:47] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "OPTIONS /api/doctors/4 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "[35m[1mDELETE /api/doctors/4 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "OPTIONS /api/doctors/3 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "[35m[1mDELETE /api/doctors/3 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:26:53] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:54] "OPTIONS /api/doctors/2 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:54] "[35m[1mDELETE /api/doctors/2 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:26:54] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:55] "OPTIONS /api/doctors/1 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:55] "[35m[1mDELETE /api/doctors/1 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:26:55] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "OPTIONS /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:26:56] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:11] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:11] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:11] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:37] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:37] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:34:37] "OPTIONS /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:37] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:34:37] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:05] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:05] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:35:05] "OPTIONS /api/admin/doctors/2/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:05] "[31m[1mPOST /api/admin/doctors/2/account HTTP/1.1[0m" 409 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "[31m[1mGET /api/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "[31m[1mGET /api/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:35:53] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:03] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:03] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:03] "OPTIONS /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:03] "OPTIONS /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:03] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:03] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:13] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "OPTIONS /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "OPTIONS /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:25] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:26] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:26] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:27] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:27] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:27] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:27] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:27] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:27] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:32] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:32] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:32] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:36:32] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:37:03] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:37:13] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:37:15] "OPTIONS /api/admin/doctors/3/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:02] "POST /api/admin/doctors/3/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$k2s7xuqK9pWhZ6dP$1490883354c7447662654a26f2f03764a9b31fdcd4658aeb083bb1d1922bf669b5be67e7311fea720f1d7cc6c258c40896fc8dbf2e079fbe4ec29baa59ac99e4', 'doctor', 3, '2026-01-02 12:38:02.745821')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$AaN2tSYGCrdN9pEC$d442a4fa3291c5681e11c5ff2518d463dff59bb9afa8d0c7b8e4634414159c4a64850136fd4c862e7e8d3f0f8a6080214e10be12e851b5893bd438f29e6fe148', 'doctor', 3, '2026-01-02 12:38:02.800782')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$WMbRM2Rd6u2LQz3U$2050080a5c7b99317daf8c90619ac5a065b34c8dcca55a0b0ee74dd625d75d614a445a98e9104cf2c3b14a18165e6116295d3b5d1f66fef8be9c083fda355bf9', 'doctor', 3, '2026-01-02 12:38:02.839046')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$4aORwbcyGwWfVi4n$425d2c48e0c858ab083b37529216f468f4de291e6e216ae57b2cf596c5d844a1ca2d2de985f3858f008257cd080c8b40f39e5f555e36d246ae7319e265f1ddeb', 'doctor', 3, '2026-01-02 12:38:02.753191')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$94fO7v3aE0PETs1O$ddc081531b2e79fcd7ad7d2baba622a9601e84c4b4d7c21ab263197c7adbcbd6ef7e4e6547e6aaa9d28147db72881272ba96d25f4dba30cdecb286ab20051b8e', 'doctor', 3, '2026-01-02 12:38:02.760315')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$a9g86ChJmmhz9hf0$3967996976a197eeb98010558725dfd6a1d076902f461c868a0df15e783f3445ace152882b5ebe7019acb3005826cbd7afa13229538041b1daa6cec686e3547e', 'doctor', 3, '2026-01-02 12:38:02.808932')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$6xf5MoTCySb8lIoP$213f9089beec99c0062a4497b1b6804c4eba2df3c2ec403289cc66f4a6c7c14fcf2e6209b91d81b9ebadce59994f100f4348792fa01fbf2936f52efab49a92c1', 'doctor', 3, '2026-01-02 12:38:02.817477')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$8UQuNUGm9gucnX1S$ab0cdbfc0b94f05baf09be8987011898b4a307a50d14aec004791b877c7db4c07d849d59b440cb96b48e865ea9df50185315860a96658ccfc18d75ea9d25446a', 'doctor', 3, '2026-01-02 12:38:02.753567')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$RNbOJNQjzbZZPtPm$073d16f8995d218ab6b630ad67cb806fc1661f1b13b234ca807fd19cf6e99175c37b3b09c359a6a54d5e82049194d8694d7dca2bfdf776203c502033b6a249dc', 'doctor', 3, '2026-01-02 12:38:02.812463')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:02] "[35m[1mPOST /api/admin/doctors/3/account HTTP/1.1[0m" 500 -
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.username
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1478, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1458, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 223, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/amrj/Desktop/ind/web/proj/backend/app.py", line 497, in upsert_doctor_account
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+    
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ^
+  File "/home/amrj/Desktop/ind/web/proj/backend/.venv/lib64/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: accounts.username
+[SQL: INSERT INTO accounts (username, password_hash, role, doctor_id, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: ('sukablyat', 'scrypt:32768:8:1$6vnyVPKCZimAof2T$b9a7492b32acdc8d1b09d8d06cc056c85e58fb37c53dd8848cd27d841e919ed2ab79a69060ad59ab580ba8c682bbaad6204c9208abdfddf836ece09b9c53fb12', 'doctor', 3, '2026-01-02 12:38:02.837936')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+127.0.0.1 - - [02/Jan/2026 14:38:16] "POST /api/admin/doctors/3/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:34] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:35] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:35] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:35] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:35] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:35] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:35] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:39] "OPTIONS /api/patients/1 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:39] "[35m[1mDELETE /api/patients/1 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:38:39] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:39] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:53] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:53] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:53] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:38:53] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:12] "OPTIONS /api/doctors/3 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:12] "[35m[1mDELETE /api/doctors/3 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:39:12] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:12] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:13] "OPTIONS /api/doctors/2 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:13] "[35m[1mDELETE /api/doctors/2 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:39:13] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:15] "OPTIONS /api/doctors/1 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:15] "[35m[1mDELETE /api/doctors/1 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:39:15] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:24] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:44] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:39:46] "OPTIONS /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:39:50] "[31m[1mPOST /api/admin/doctors/1/account HTTP/1.1[0m" 409 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:05] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:23] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:23] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:23] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:23] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:34] "OPTIONS /api/doctors/1 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:34] "[35m[1mDELETE /api/doctors/1 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:40:34] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:40:34] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:41:22] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:42:05] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:42:12] "OPTIONS /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:42:29] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:42:31] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:42:33] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:26] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:41] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:42] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:45:44] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:23] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:23] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:23] "OPTIONS /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:23] "OPTIONS /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:23] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:23] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "GET /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:27] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:47:32] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "[35m[1mPOST /api/doctors HTTP/1.1[0m" 201 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:24] "POST /api/admin/doctors/1/account HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:49] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:49] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:49:54] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:49:56] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:56] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:49:57] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:49:59] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:59] "OPTIONS /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:59] "OPTIONS /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:59] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:49:59] "GET /api/doctor/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:18] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:18] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:50:21] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "OPTIONS /api/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "OPTIONS /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "[31m[1mGET /api/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:22] "[31m[1mGET /api/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [02/Jan/2026 14:50:28] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:29] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:37] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:37] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:37] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:50:37] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:04] "OPTIONS /api/doctors/10 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:04] "[35m[1mDELETE /api/doctors/10 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:04] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:04] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:05] "OPTIONS /api/doctors/9 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:05] "[35m[1mDELETE /api/doctors/9 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:05] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:05] "OPTIONS /api/doctors/8 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:05] "[35m[1mDELETE /api/doctors/8 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:05] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:07] "OPTIONS /api/doctors/1 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:07] "[35m[1mDELETE /api/doctors/1 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:07] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:08] "OPTIONS /api/doctors/4 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:08] "[35m[1mDELETE /api/doctors/4 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:08] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "OPTIONS /api/doctors/5 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "[35m[1mDELETE /api/doctors/5 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "OPTIONS /api/doctors/6 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "[35m[1mDELETE /api/doctors/6 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "OPTIONS /api/doctors/7 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "[35m[1mDELETE /api/doctors/7 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "OPTIONS /api/doctors/3 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "[35m[1mDELETE /api/doctors/3 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "OPTIONS /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:09] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:10] "OPTIONS /api/doctors/2 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:10] "[35m[1mDELETE /api/doctors/2 HTTP/1.1[0m" 204 -
+127.0.0.1 - - [02/Jan/2026 14:51:10] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "OPTIONS /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "OPTIONS /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "OPTIONS /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "GET /api/doctors HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2026 14:51:12] "GET /api/appointments?include=patient,doctor HTTP/1.1" 200 -
